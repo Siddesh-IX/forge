@@ -21,5 +21,5 @@ app.use(errorMiddleware);
 
 app.listen(env.SERVER_PORT, () => {
   // eslint-disable-next-line no-console
-  console.log(`Project Forge server running on port ${env.SERVER_PORT}`);
+  console.log(`Forge server running on port ${env.SERVER_PORT}`);
 });

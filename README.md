@@ -1,8 +1,8 @@
-# Project Forge
+# Forge
 
 **Organization's coding standards, scaffolded in seconds.**
 
-You describe what you want to build, and Project Forge generates a complete, ready-to-use project — folder structure, config files, linting, coding standards — all wired up and working.
+You describe what you want to build, and Forge generates a complete, ready-to-use project — folder structure, config files, linting, coding standards — all wired up and working.
 
 ---
 

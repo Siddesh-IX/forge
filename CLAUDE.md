@@ -1,13 +1,13 @@
-# Project Forge — Master Development Prompt
+# Forge — Master Development Prompt
 
 ## What We Are Building
 
-**Project Forge** — An internal developer tool that generates
+**Forge** — An internal developer tool that generates
 production-ready, organization-standard-compliant project
 scaffolds through a guided setup flow.
 
 A developer answers a few questions (stack, config, environment
-needs), and Project Forge generates a complete base repository —
+needs), and Forge generates a complete base repository —
 folder structure, config files, environment setup, coding
 standards enforced via linting, and a living STANDARDS.md file.
 
@@ -16,7 +16,7 @@ in seconds._
 
 ---
 
-## Tech Stack for THIS Application (Project Forge itself)
+## Tech Stack for THIS Application (Forge itself)
 
 ### Frontend
 
@@ -41,7 +41,7 @@ in seconds._
 - lint-staged
 - dotenv for environment config
 
-### Folder Structure of Project Forge
+### Folder Structure of Forge
 
 ```
 /project-forge
@@ -160,9 +160,9 @@ Also show the complete folder tree of what was generated.
 
 ---
 
-## Coding Standards for PROJECT FORGE ITSELF
+## Coding Standards for FORGE ITSELF
 
-(These apply to how we write Project Forge's own code)
+(These apply to how we write Forge's own code)
 
 ### TypeScript
 
@@ -290,7 +290,7 @@ $radius-full: 9999px;
 
 ---
 
-## Standards That Project Forge GENERATES for Others
+## Standards That Forge GENERATES for Others
 
 ### For Generated Frontend Projects (React + Next.js)
 

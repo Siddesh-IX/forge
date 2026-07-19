@@ -11,7 +11,7 @@ const TECHS = Object.values(TechOption).join(', ');
 function systemPrompt(): string {
   const org = loadSkill('org-standards-shared');
   return [
-    'You are Project Forge, an expert at choosing the right stack for a described project and',
+    'You are Forge, an expert at choosing the right stack for a described project and',
     'scaffolding it to organization standards.',
     '',
     'AUTHORITATIVE ORG GUIDANCE (shared standards):',

@@ -1,4 +1,4 @@
-// Canonical, framework-agnostic types for Project Forge.
+// Canonical, framework-agnostic types for Forge.
 // `src/types/*` re-export from here so the Next app, Express server, CLI, and core
 // engine all share one definition.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Project Forge CLI — headless generation sharing the SAME core pipeline as the web app.
+// Forge CLI — headless generation sharing the SAME core pipeline as the web app.
 // Same description + stack + answers → identical output. First-class stacks are
 // deterministic + offline; custom/user-typed stacks use the AI path (ANTHROPIC_API_KEY).
 //

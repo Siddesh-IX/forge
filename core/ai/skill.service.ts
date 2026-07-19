@@ -9,7 +9,7 @@ import type { StackSelection } from '../types';
 function systemPrompt(selection: StackSelection): string {
   const org = loadSkill('org-standards-shared');
   return [
-    'You are Project Forge. Author a scaffold SKILL.md for a technology the org does NOT ship a',
+    'You are Forge. Author a scaffold SKILL.md for a technology the org does NOT ship a',
     'first-class skill for. Follow the shared org standards below EXACTLY and keep the same shape',
     'and density as the existing scaffold skills.',
     '',

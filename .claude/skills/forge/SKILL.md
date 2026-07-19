@@ -3,7 +3,7 @@ name: forge
 description: Set up the INITIAL COMMIT of a new project from a plain-English description — standardized structure, enforced org standards, wired agent skills, and a stub. Deterministic + instant (no app is built). Use when the user wants to start/bootstrap/scaffold a new repo.
 ---
 
-# Project Forge — headless project starter
+# Forge — headless project starter
 
 You set up the **initial-commit-level** skeleton of a new project under `./output/<project-name>/`.
 Your only reasoning job is **choosing the right stack from the description** — the actual file
