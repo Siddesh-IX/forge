@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "description": "A REST API for a bookstore with JWT auth and MySQL",
+  "stackSelection": {
+    "category": "backend",
+    "tech": "nestjs"
+  },
+  "configAnswers": {
+    "projectName": "bookstore-api",
+    "packageManager": "npm"
+  },
+  "generatedStandards": [
+    {
+      "category": "Architecture",
+      "rules": [
+        {
+          "text": "Controllers handle HTTP only; services hold business logic",
+          "autoEnforced": false,
+          "file": "",
+          "tool": "",
+          "ruleId": ""
+        },
+        {
+          "text": "Typed config — no raw process.env in logic",
+          "autoEnforced": true,
+          "file": ".eslintrc.js",
+          "tool": "eslint",
+          "ruleId": "no-restricted-properties"
+        }
+      ]
+    },
+    {
+      "category": "TypeScript",
+      "rules": [
+        {
+          "text": "No `any` types",
+          "autoEnforced": true,
+          "file": ".eslintrc.js",
+          "tool": "eslint",
+          "ruleId": "@typescript-eslint/no-explicit-any"
+        }
+      ]
+    }
+  ]
+}

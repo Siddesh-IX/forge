@@ -1,0 +1,14 @@
+@use '@/styles/variables' as *;
+
+.step-indicator {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: $spacing-md 0;
+
+  &__label {
+    color: $color-text-secondary;
+    font-family: $font-family-primary;
+    font-size: $font-size-sm;
+  }
+}

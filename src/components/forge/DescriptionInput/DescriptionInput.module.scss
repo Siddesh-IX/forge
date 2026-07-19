@@ -1,0 +1,165 @@
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.description-input {
+  position: relative;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: $spacing-md $spacing-md $spacing-lg;
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: $spacing-sm;
+    text-align: center;
+    padding: $spacing-xl;
+    background-color: rgba(10, 10, 10, 0.82);
+    backdrop-filter: blur(3px);
+    border-radius: $radius-lg;
+  }
+
+  &__overlay-title {
+    margin: $spacing-sm 0 0;
+    font-size: $font-size-xl;
+    color: $color-text-primary;
+  }
+
+  &__overlay-text {
+    margin: 0;
+    max-width: 420px;
+    font-size: $font-size-sm;
+    color: $color-text-secondary;
+  }
+
+  &__brand {
+    text-align: center;
+    margin-bottom: $spacing-xl;
+  }
+
+  &__brand-name {
+    font-size: $font-size-3xl;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: $color-primary-light;
+    margin: 0;
+  }
+
+  &__brand-tagline {
+    font-size: $font-size-lg;
+    color: $color-text-secondary;
+    margin: $spacing-xs 0 0;
+  }
+
+  &__brand-sub {
+    display: block;
+    font-size: $font-size-sm;
+    font-weight: 600;
+    color: $color-primary-light;
+    margin-top: $spacing-xs;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  &__header {
+    text-align: center;
+    margin: $spacing-lg 0 $spacing-xl;
+  }
+
+  &__title {
+    font-size: $font-size-2xl;
+    color: $color-text-primary;
+    margin: 0 0 $spacing-sm;
+  }
+
+  &__subtitle {
+    font-size: $font-size-md;
+    color: $color-text-secondary;
+    margin: 0 auto;
+    max-width: 560px;
+    line-height: 1.4;
+  }
+
+  &__textarea {
+    width: 100%;
+    background-color: $color-surface;
+    color: $color-text-primary;
+    border: 1px solid $color-border;
+    border-radius: $radius-md;
+    padding: $spacing-md;
+    font-family: $font-family-primary;
+    font-size: $font-size-md;
+    resize: vertical;
+    min-height: 90px;
+
+    &:focus {
+      outline: none;
+      border-color: $color-primary;
+    }
+  }
+
+  &__error {
+    color: $color-error;
+    font-size: $font-size-sm;
+    margin-top: $spacing-sm;
+  }
+
+  &__hint {
+    color: $color-warning;
+    font-size: $font-size-sm;
+    margin-top: $spacing-sm;
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: $spacing-xl;
+  }
+
+  &__import-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-xs;
+    align-items: flex-start;
+  }
+
+  &__import {
+    display: inline-flex;
+    align-items: center;
+    gap: $spacing-xs;
+    background: transparent;
+    border: none;
+    color: $color-text-secondary;
+    font-size: $font-size-sm;
+    cursor: pointer;
+
+    &:hover {
+      color: $color-primary-light;
+    }
+  }
+
+  &__import-hint {
+    font-size: $font-size-xs;
+    color: $color-text-secondary;
+    opacity: 0.7;
+    margin-left: $spacing-md;
+
+    code {
+      background-color: $color-surface-elevated;
+      color: $color-primary-light;
+      padding: 2px $spacing-xs;
+      border-radius: $radius-sm;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: $font-size-xs;
+    }
+  }
+
+  &__file {
+    display: none;
+  }
+}

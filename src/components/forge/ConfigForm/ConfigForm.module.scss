@@ -1,0 +1,64 @@
+@use '@/styles/variables' as *;
+@use '@/styles/mixins' as *;
+
+.config-form {
+  @include flex-column;
+
+  align-items: center;
+  min-height: 100vh;
+  padding: $spacing-xl $spacing-md;
+  gap: $spacing-xl;
+  max-width: 700px;
+  margin: 0 auto;
+
+  &__progress {
+    width: 100%;
+  }
+
+  &__progress-label {
+    display: block;
+    font-size: $font-size-sm;
+    color: $color-text-secondary;
+    margin-bottom: $spacing-sm;
+    text-align: right;
+  }
+
+  &__progress-bar {
+    border-radius: $radius-sm;
+    height: 6px;
+    background-color: $color-surface-elevated;
+  }
+
+  &__section {
+    @include card-base;
+
+    width: 100%;
+    padding: $spacing-xl;
+  }
+
+  &__section-title {
+    font-size: $font-size-xl;
+    font-weight: 600;
+    color: $color-primary-light;
+    margin-bottom: $spacing-xl;
+    padding-bottom: $spacing-sm;
+    border-bottom: 1px solid $color-border;
+  }
+
+  &__fields {
+    @include flex-column;
+
+    gap: $spacing-md;
+  }
+
+  &__actions {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: $spacing-md;
+  }
+
+  &__action-text {
+    margin-left: $spacing-sm;
+  }
+}

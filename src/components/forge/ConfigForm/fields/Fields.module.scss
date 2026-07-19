@@ -1,0 +1,29 @@
+@use '@/styles/variables' as *;
+
+.field {
+  margin-bottom: $spacing-lg;
+
+  &__label {
+    color: $color-text-primary;
+    font-family: $font-family-primary;
+    font-size: $font-size-md;
+  }
+
+  &__select {
+    color: $color-text-primary;
+    font-family: $font-family-primary;
+  }
+
+  &__radio {
+    color: $color-primary;
+  }
+
+  &__toggle {
+    color: $color-primary;
+  }
+
+  &__option {
+    color: $color-text-primary;
+    font-family: $font-family-primary;
+  }
+}

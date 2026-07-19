@@ -1,0 +1,36 @@
+@use '@/styles/variables' as *;
+
+.button {
+  font-family: $font-family-primary;
+  font-size: $font-size-md;
+  font-weight: 600;
+  text-transform: none;
+  padding: $spacing-sm $spacing-xl;
+  border-radius: $radius-md;
+  transition: all 0.2s ease;
+
+  &--primary {
+    background-color: $color-primary;
+    color: $color-text-primary;
+
+    &:hover {
+      background-color: $color-primary-dark;
+    }
+  }
+
+  &--secondary {
+    background-color: $color-secondary;
+    color: $color-text-primary;
+  }
+
+  &--outlined {
+    border-color: $color-border;
+    color: $color-text-secondary;
+
+    &:hover {
+      border-color: $color-primary;
+      color: $color-primary-light;
+      background-color: transparent;
+    }
+  }
+}
