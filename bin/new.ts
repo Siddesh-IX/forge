@@ -9,7 +9,7 @@ import { generateInitialCommit } from '../core/generate';
 import { writeToDisk, computeImpact, detectDevTooling } from '../core/scaffold';
 import { initialCommit } from '../core/git';
 import { hasTemplate } from '../core/templates';
-import { TechOption } from '../core/types';
+import { TechOption, type ConfigAnswers } from '../core/types';
 
 function log(msg: string): void {
   stdout.write(msg + '\n');
@@ -45,7 +45,20 @@ function main(): void {
 
   const doGit = args['no-git'] !== 'true';
 
-  const { files, standards } = generateInitialCommit({ tech, projectName, packageManager });
+  // Optional DB/ORM/Auth — materialized into the scaffold when provided (env + docker
+  // compose + client/schema + auth stub), matching the web and `npm run forge` flows.
+  // Omit any of them to skip. "none" is treated the same as omitting.
+  const configAnswers: ConfigAnswers = { projectName, packageManager };
+  if (args.db && args.db !== 'none') configAnswers.database = args.db;
+  if (args.orm && args.orm !== 'none') configAnswers.orm = args.orm;
+  if (args.auth && args.auth !== 'none') configAnswers.authStrategy = args.auth;
+
+  const { files, standards } = generateInitialCommit({
+    tech,
+    projectName,
+    packageManager,
+    configAnswers,
+  });
   writeToDisk(files, outDir).then(() => {
     const impact = computeImpact(files, standards, null);
     log(`\n✓ Initial commit scaffolded for ${projectName} (${tech})`);
@@ -55,6 +68,12 @@ function main(): void {
       `  Standards enforced:  ${impact.standardsEnforced} (review-only: ${impact.standardsReviewOnly})`
     );
     log(`  Dev-tooling wired:   ${detectDevTooling(files).join(', ')}`);
+    const wired = [
+      configAnswers.database && `db=${configAnswers.database}`,
+      configAnswers.orm && `orm=${configAnswers.orm}`,
+      configAnswers.authStrategy && `auth=${configAnswers.authStrategy}`,
+    ].filter(Boolean);
+    if (wired.length) log(`  Config materialized: ${wired.join(', ')}`);
 
     if (doGit) {
       const git = initialCommit(outDir);
